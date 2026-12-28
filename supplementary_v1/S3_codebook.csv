@@ -1,0 +1,32 @@
+code,meaning
+C0,No relevant direction for the narrowly defined applicable question
+C1,Only inferential direction
+C2,Explicit element; material component under-specified
+C3,"Sufficient identifiable direction for the narrow question, not legal compliance"
+NA,Question inapplicable
+U,Insufficient source evidence for coverage
+GL,"Assign only when applicability, material residual ambiguity and proportionality of clarification are all established."
+IF,Justified risk-based flexibility
+EC,An applicable external mechanism addresses the scoped expectation without material residual ambiguity. Preserve its authority and limits.
+IM,Implementation deficiency only with actual implementation evidence
+AC,Already covered in target
+OS,Outside remit
+UR,Evidence or interpretation is insufficient to settle the disposition.
+NE,Dimension outside this unit’s coding focus. No inference about applicability or evidence.
+RC,"Role clarity — actor, task and handoff."
+ES,"Evidence specificity — information, scope and upkeep."
+DT,Decision triggers — event and associated action.
+AU,Auditability — evidence connecting a claim to a reviewable decision.
+EC1,Normative authority of source.
+EC2,"Applicability to actor, lifecycle stage and context."
+EC3,Correspondence to the operational expectation.
+EC4,Compatibility with applicable regulatory obligations.
+EC5,Residual ambiguity and reasons for retaining or withholding EC.
+A,Expectation falls within the relevant scope.
+R,"Material ambiguity remains after existing coverage, alternatives and justified flexibility are considered."
+P,Clarification would address that ambiguity proportionately.
+documentary question,One scoped question contributing to the 33-question distribution.
+constructed boundary case,Illustrative boundary test included only in the 37-record register and provenance totals.
+previous_expectation,Wording before editorial scope clarification. Blank means unchanged.
+previous_disposition,Earlier analytical disposition before reassessment.
+author_verification_status,Pending indicates no documented author sign-off. Internal count checks do not verify the source interpretation.
