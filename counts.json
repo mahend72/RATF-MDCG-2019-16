@@ -1,0 +1,17 @@
+{
+  "total": 37,
+  "documentary": 33,
+  "constructed": 4,
+  "dispositions": {
+    "AC": 18,
+    "UR": 5,
+    "EC": 9,
+    "GL": 1
+  },
+  "coverage": {
+    "C3": 18,
+    "C2": 9,
+    "C1": 5,
+    "C0": 1
+  }
+}

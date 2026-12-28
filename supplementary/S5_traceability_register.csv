@@ -1,0 +1,38 @@
+unit_id,source,context,actor,evidence,decision,status
+A01,2.4,Product risk terminology,Actor identified in expectation; statutory status context dependent,Existing risk file,Use existing mechanism; assess scope,AC
+A02,2.2; 2.4; Annex IV,Product risk terminology,Manufacturer or relevant evidence custodian,Risk-category crosswalk in existing file,Use existing mechanism; assess scope,AC
+A03,2.4; 3.8; 5.1,Product risk terminology,Responsible decision owner under applicable regime,Risk assessment revision,Use existing mechanism; assess scope,AC
+A04,2.4; 3.2; 4.1,Product risk terminology,Evidence custodian and appropriate reviewing forum,Optional decision rationale field,Retain uncertainty or reject inappropriate requirement,UR
+A05,3.8; 5.1,Marketed device; lifecycle and support,Actor identified in expectation; statutory status context dependent,Existing PMS plan,Use existing mechanism; assess scope,AC
+A06,5.1; 1.4,Marketed device; lifecycle and support,Manufacturer or relevant evidence custodian,Use applicable Annex III plan,Use existing mechanism; assess scope,EC
+A07,3.8; 5.1,Marketed device; lifecycle and support,Responsible decision owner under applicable regime,Event to risk revision,Use existing mechanism; assess scope,AC
+A08,4.1; 5.1,Marketed device; lifecycle and support,Evidence custodian and appropriate reviewing forum,Versioned technical file and test record,Use existing mechanism; assess scope,AC
+A09,3.8,Marketed device; lifecycle and support,Responsible decision owner under applicable regime,Document a risk-based objective; statutory deadlines unaffected,Retain uncertainty or reject inappropriate requirement,IF
+A10,3.8; 4.1; 4.2,Marketed device; lifecycle and support,Manufacturer or relevant evidence custodian,Reuse N70 transition plan; retain manufacturer legal accountability,Use existing mechanism; assess scope,EC
+A11,3.8; 5.1,Marketed device; lifecycle and support,Responsible decision owner under applicable regime,Support event and risk decision,Use existing mechanism; assess scope,EC
+A12,2.6.2; 3.8; 4.1,Marketed device; lifecycle and support,Evidence custodian and appropriate reviewing forum,Local continuation or replacement decision,Use existing mechanism; assess scope,EC
+A13,3.1 practices 1 and 4,Software-containing device; development/release,Actor identified in expectation; statutory status context dependent,Supplier security management record,Use existing mechanism; assess scope,AC
+A14,4.2 p.26,Software-containing device; development/release,Manufacturer or relevant evidence custodian,Existing component inventory,Use existing mechanism; assess scope,AC
+A15,4.2 p.26,Software-containing device; development/release,Manufacturer or relevant evidence custodian,N73 component fields where applicable,Use existing mechanism; assess scope,EC
+A16,3.8; 4.1; 4.2 p.26,Software-containing device; development/release,Responsible decision owner under applicable regime,Release-to-inventory reference,Use existing mechanism; assess scope,EC
+A17,4.1; 4.2; 2.6.2,Software-containing device; development/release,Evidence custodian and appropriate reviewing forum,Site asset record plus release inventory,Use existing mechanism; assess scope,EC
+A18,4.2 p.26,Software-containing device; development/release,Manufacturer or relevant evidence custodian,No EU requirement inferred,Retain uncertainty or reject inappropriate requirement,OS
+A19,3.1 practice 5; 3.7; 4.1,Software-containing device; verification,Actor identified in expectation; statutory status context dependent,Verification plan owner,Use existing mechanism; assess scope,AC
+A20,3.7; 4.1,Software-containing device; verification,Manufacturer or relevant evidence custodian,Existing V&V reports,Use existing mechanism; assess scope,AC
+A21,5.1 p.29,Software-containing device; verification,Responsible decision owner under applicable regime,Reassessment and retest decision,Use existing mechanism; assess scope,AC
+A22,3.1 practice 5; 3.7; 4.1; 5.1,Software-containing device; verification,Evidence custodian and appropriate reviewing forum,Risk-to-test trace record if not already available,Retain uncertainty or reject inappropriate requirement,UR
+A23,3.7; 1.4,Software-containing device; verification,Manufacturer or relevant evidence custodian,Risk-justified testing scope,Retain uncertainty or reject inappropriate requirement,IF
+A24,2.6.1,Connected device; deployment,Actor identified in expectation; statutory status context dependent,Integration plan,Use existing mechanism; assess scope,AC
+A25,2.3; 3.6; 4.2 p.26,Connected device; deployment,Manufacturer or relevant evidence custodian,Instructions for use and configuration record,Use existing mechanism; assess scope,AC
+A26,2.6.2; 3.8,Connected device; deployment,Responsible decision owner under applicable regime,Change-impact review,Use existing mechanism; assess scope,AC
+A27,2.6; 3.6; 4.2; 4.3,Connected device; deployment,Evidence custodian and appropriate reviewing forum,Assumption-to-owner-to-evidence record,Retain uncertainty or reject inappropriate requirement,UR
+A28,2.6.2; 3.6,Product/service boundary; applicable regime,Actor identified in expectation; statutory status context dependent,Operator maintenance record,Use existing mechanism; assess scope,AC
+A29,4.2 pp.26–27; 4.3,Product/service boundary; applicable regime,Manufacturer or relevant evidence custodian,Network and hosting documentation,Use existing mechanism; assess scope,AC
+A30,6.1; Annex I,Product/service boundary; applicable regime,Responsible decision owner under applicable regime,Separate organisational incident decision,Use existing mechanism; assess scope,EC
+A31,6.1; Annex I (chapter 7),Product/service boundary; applicable regime,Evidence custodian and appropriate reviewing forum,Refresh mapping and point to applicable national transposition; retain independent legal decisions,Consider navigation clarification,GL
+A32,1.4; 6.1,Product/service boundary; applicable regime,Actor identified in expectation; statutory status context dependent,Controller/processor applicability record,Use existing mechanism; assess scope,EC
+A33,1.2; 6.1,Product/service boundary; applicable regime,Actor identified in expectation; statutory status context dependent,Product-scope record,Retain uncertainty or reject inappropriate requirement,OS
+A34,2.6.2,Marketed device; vulnerability or incident,Actor identified in expectation; statutory status context dependent,Notification route,Use existing mechanism; assess scope,AC
+A35,5.2,Marketed device; vulnerability or incident,Responsible decision owner under applicable regime,Vigilance decision record,Use existing mechanism; assess scope,AC
+A36,3.8; 5.1; 4.3,Marketed device; vulnerability or incident,Manufacturer or relevant evidence custodian,Reuse existing CVD plan; assess residual detail,Retain uncertainty or reject inappropriate requirement,UR
+A37,3.8; 4.1; 5.1,Marketed device; vulnerability or incident,Evidence custodian and appropriate reviewing forum,Decision rationale and notification log,Retain uncertainty or reject inappropriate requirement,UR

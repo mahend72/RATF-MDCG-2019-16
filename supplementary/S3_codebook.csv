@@ -1,0 +1,14 @@
+code,meaning
+C0,No relevant direction for the narrowly defined applicable question
+C1,Only inferential direction
+C2,Explicit element; material component under-specified
+C3,"Sufficient identifiable direction for the narrow question, not legal compliance"
+NA,Question inapplicable
+U,Insufficient source evidence for coverage
+GL,Residual guidance ambiguity in bounded corpus; not adjudicated legal defect
+IF,Justified risk-based flexibility
+EC,"External route sufficiently specifies the narrow expectation as a documentary option, not proof of adoption"
+IM,Implementation deficiency only with actual implementation evidence
+AC,Already covered in target
+OS,Outside remit
+UR,Contextual conclusion unresolved

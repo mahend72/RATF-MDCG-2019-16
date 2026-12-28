@@ -1,0 +1,8 @@
+theme,records,dispositions,response
+R1,A01; A02; A03; A04,AC:3; UR:1,Retain existing conceptual distinctions; optional rationale crosswalk
+R2,A05; A06; A07; A08; A09; A10; A11; A12,AC:3; EC:4; IF:1,Reuse PMS law and N70 support route; do not prescribe universal deadlines
+R3,A13; A14; A15; A16; A17; A18,AC:2; EC:3; OS:1,Reuse N73; distinguish EU and US statutory scope
+R4,A19; A20; A21; A22; A23,AC:3; UR:1; IF:1,Reuse V&V; detailed traceability remains unresolved
+R5,A24; A25; A26; A27,AC:3; UR:1,Reuse existing environment/integrator provisions; handoff is open
+R6,A28; A29; A30; A31; A32; A33,AC:2; EC:2; GL:1; OS:1,Update NIS-era navigation; separate legal thresholds
+R7,A34; A35; A36; A37,AC:2; UR:2,Reuse escalation and vigilance; CVD detail remains open
